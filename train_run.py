@@ -62,11 +62,11 @@ def run():
     torchinfo.summary(model,input_size=(1,2,1024),depth=2)
     
     #train
-    # run_training(model,build_dir,data_loader_train, data_loader_val, batch_size)
+    run_training(model,build_dir,data_loader_train, data_loader_val, batch_size)
 
     #load
-    load_path="my_first_run/model.pth"
-    model.load_state_dict(torch.load(load_path))
+    #load_path="my_first_run/model.pth"
+    #model.load_state_dict(torch.load(load_path))
 
 
     (y_pred,y_exp,y_snr)=test_model(model,data_loader_test)
