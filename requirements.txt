@@ -1,0 +1,8 @@
+setuptools==68.2.2
+scikit-learn==1.2.1
+numpy==1.24.1
+h5py==3.12.1
+torchinfo==1.8.0
+torch==1.13.1
+matplotlib==3.7.0
+tqdm==4.64.1
